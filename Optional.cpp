@@ -25,7 +25,7 @@ std::string readFile(const std::string& addr){
         return output; // Stream automatically closes.
     }
     
-
+    
     return {};
 }
 
@@ -33,13 +33,14 @@ std::string readFile(const std::string& addr){
 // doing the same thing with Optional
 std::optional<std::string> readFile2(const std::string& addr){
     std::ifstream stream(addr);
-
+    
     if(stream){
         std::string output;
         std::string line;
-
+        
         while(std::getline(stream, line)){
             output += line;
+            output += "\n";
         }
 
         return output;
