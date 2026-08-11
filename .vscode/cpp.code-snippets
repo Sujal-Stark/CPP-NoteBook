@@ -1,0 +1,17 @@
+{
+  "C++ Boilerplate": {
+    "scope": "cpp",
+    "prefix": "cpp",
+    "body": [
+      "#include <iostream>",
+      "",
+      "",
+      "",
+      "int main(int argc, char const* argv[]) {",
+      "    $0",
+      "    return 0;",
+      "}"
+    ],
+    "description": "Custom C++ Boilerplate"
+  }
+}
