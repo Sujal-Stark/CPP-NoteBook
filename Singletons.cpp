@@ -17,7 +17,7 @@
 
 class Singleton{
     // static Singleton instance; 
-    
+
     float IFloat(){
         /* 
             Suppose this is an internal implementation of 
@@ -69,6 +69,30 @@ class Singleton{
     But there is another way to do this one...
     explained in Constructor.
 */
+
+
+// Same thing can be done with Namespace
+
+namespace SingleTonClass{
+    float IFloat(){
+        /*
+            Suppose some complex implementaion
+        */
+
+        return 0.5f;
+    }
+
+    float Float(){
+        return IFloat();
+    }
+
+    /*
+        Although in case of namespace approach
+        we can't make public private to our code and neither
+        we can assign the singleton instance to other variable 
+        because there isn't no singleton instance at all
+    */
+};
 
 int main(int argc, char const* argv[]) {
     // Singleton inst = Singleton::get(); -> NOT possible due to copy constructor
