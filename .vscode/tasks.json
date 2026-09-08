@@ -9,7 +9,8 @@
                 "-g",
                 "${file}",
                 "-o",
-                "${workspaceFolder}/OUT/${fileBasenameNoExtension}.out"
+                "${workspaceFolder}/OUT/${fileBasenameNoExtension}.out",
+                "-lsqlite3"
             ],
             "group": {
                 "kind": "build",

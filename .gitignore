@@ -69,3 +69,6 @@ Testing/
 .cache/
 OUT/
 Sample/
+
+# Databases
+*.db
