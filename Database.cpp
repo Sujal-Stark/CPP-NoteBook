@@ -21,7 +21,7 @@ void openDatabase(sqlite3* database, const char* file){
     */
 
     int opened = sqlite3_open(file, &database);
-    if(opened)std::cout << "Database couldn't be opened" << std::endl;
+    if(opened != SQLITE_OK)std::cout << "Database couldn't be opened" << std::endl;
     else{
         std::cout << "Database opened successfully" << std::endl;
         db = database;
